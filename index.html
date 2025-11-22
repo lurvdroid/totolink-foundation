@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TotoLink Foundation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --soft-coral: #FF6F61;
+      --teal-blue: #008080;
+      --creamy-white: #FFF9F4;
+      --muted-olive: #708238;
+      --font-family: 'Poppins', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-family);
+      background-color: var(--creamy-white);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--teal-blue);
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    header .logo {
+      font-weight: 600;
+      font-size: 1.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 1.5rem;
+      padding: 0;
+      margin: 0;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+      padding: 0.25rem 0.75rem;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background-color: var(--soft-coral);
+    }
+
+    .hero {
+      text-align: center;
+      padding: 4rem 1rem;
+      background-color: var(--creamy-white);
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+      color: var(--soft-coral);
+      font-weight: 600;
+    }
+
+    .hero p {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      color: var(--teal-blue);
+    }
+
+    .btn {
+      padding: 0.75rem 2rem;
+      font-weight: 600;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-block;
+      transition: background-color 0.3s ease;
+      color: white;
+    }
+
+    .btn-primary {
+      background-color: var(--soft-coral);
+      margin-right: 1rem;
+    }
+
+    .btn-primary:hover {
+      background-color: #e15b4f;
+    }
+
+    .btn-secondary {
+      background-color: var(--muted-olive);
+    }
+
+    .btn-secondary:hover {
+      background-color: #5a6d27;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+      color: var(--teal-blue);
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .programs ul {
+      list-style-type: disc;
+      margin-left: 1.5rem;
+      font-size: 1.1rem;
+      color: #444;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem 0;
+      background-color: var(--teal-blue);
+      color: white;
+      font-size: 0.9rem;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        justify-content: center;
+        gap: 1rem;
+      }
+
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+
+      nav ul {
+        flex-direction: column;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">TotoLink Foundation</div>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#donate">Donate</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Connecting Mothers & Children through Mobile Health</h1>
+    <p>Digital care. Community health workers. Better maternal & child outcomes.</p>
+    <a href="#donate" class="btn btn-primary">Donate Now</a>
+    <a href="#contact" class="btn btn-secondary">Get Involved</a>
+  </section>
+
+  <section id="about">
+    <h2>About TotoLink Foundation</h2>
+    <p>
+      At TotoLink Foundation, we leverage mobile technology and community-based health workers to improve maternal and child health outcomes in underserved communities. Our work focuses on digital prenatal support, disease monitoring, early danger sign detection, and empowering mothers with health education through accessible platforms.
+    </p>
+  </section>
+
+  <section id="programs" class="programs">
+    <h2>Our Programs</h2>
+    <ul>
+      <li>Mobile Prenatal Support</li>
+      <li>Community Health Worker Training</li>
+      <li>Early Danger Sign Detection</li>
+      <li>Health Education & Outreach</li>
+    </ul>
+  </section>
+
+  <section id="donate">
+    <h2>Support Our Work</h2>
+    <p>Your donations help us reach more mothers and children with life-saving care.</p>
+    <a href="#" class="btn btn-primary">Donate Now</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@totolinkfoundation.org</p>
+    <p>Phone: +254 700 000000</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 TotoLink Foundation. All rights reserved.</p>
+  </footer>
+</body>
+</html>
